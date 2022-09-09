@@ -3,6 +3,24 @@
 ![20220906_230442](https://user-images.githubusercontent.com/45001009/188738272-5aa89d6b-63bf-4b73-bda8-01508b8e174f.jpg)
 
 ## Selectors & Properties:
+```css
+article:nth-of-type(1) {
+  height: 75vh;
+  max-width: 25em;
+  min-width:20em;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  background-image: url(../assets/stock-background.jpg); /* Photo by Philippe Donn: https://www.pexels.com/photo/stars-1257860/ */
+  background-position: center;
+  background-size: cover;
+  box-shadow:0 0 20px 20px rgba(0,0,0,.1);
+  border-radius:1rem;
+  transition:.25s;
+  z-index: 3;
+
+}
+```
 ### nth-of-type()
 De nth-of-type selector wordt gebruikt om een specifiek element aan te spreken uit meerdere keuzes. De nth-of-type selector wordt gebruikt in combinatie met een nummer dat in relatie staat tot de positie van het element in de DOM. De selector is een van mijn meest gebruikte selector omdat deze makkelijk in combinatie met andere selectors gebruikt kan worden om specifieke elementen uit een hoop aan te spreken.
 
